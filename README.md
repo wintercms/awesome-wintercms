@@ -174,6 +174,7 @@ Winter CMS is also compatible with most OctoberCMS plugins available at https://
 - [Norotoro.FirebaseUsers](https://packagist.org/packages/norotaro/wn-firebaseusers-plugin) - Syncs Winter.User frontend users with Firebase.
 - [Norotoro.Guardian](https://packagist.org/packages/norotaro/wn-guardian-plugin) - Easily restrict access to routes declared by plugins in `routes.php`.
 - [Norotoro.Rest](https://packagist.org/packages/norotaro/wn-rest-plugin) - Utilities for creating Rest endpoints in WinterCMs.
+- [Plandalf.Checkout](https://github.com/plandalf/plandalf-winter) - Adds buy buttons, inline checkouts and countdown timers from a Plandalf account.
 - [PlanetaDeleste.LocationTowns](https://packagist.org/packages/planetadeleste/wn-locationtowns-plugin) - Adds cities / towns to Winter.Location.
 - [Skripteria.Snowflake](https://packagist.org/packages/skripteria/wn-snowflake-plugin) - Dynamic content manager.
 - [Skripteria.SiteSearch](https://packagist.org/packages/skripteria/wn-site-search-plugin) - Provides global search for the frontend.
