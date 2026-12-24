@@ -146,6 +146,7 @@ Winter CMS is also compatible with most OctoberCMS plugins available at https://
 - [Flynsarmy.ImageOptimizer](https://github.com/Flynsarmy/wn-imageoptimizer-plugin) - Automatically optimizes images on upload/resize.
 - [Flynsarmy.Menu](https://github.com/Flynsarmy/wn-menu-plugin) - This plugin adds customisable and flexible menu generation to Winter CMS with a convenient drag and drop UI.
 - [GinoPane.BlogTaxonomy](https://packagist.org/packages/ginopane/wn-blogtaxonomy-plugin) - A robust Winter CMS plugin which extends Winter Blog Plugin with useful taxonomies.
+- [GradesCom.GradesReviews](https://github.com/smart-sites/grades-reviews-wintercms) - Show Google reviews and reviews from other sites with a Grades.com review widget: settings page, page component and Twig function.
 - [HendrikErz.DashboardWidgets](https://packagist.org/packages/hendrikerz/wn-dashboard-widgets-plugin) - A comprehensive plugin for a set of basic dashboard widgets.
 - [Imateo.Dump](https://packagist.org/packages/imateo/wn-dump-plugin) - Winter CMS twig dump.
 - [JonasPardon.Pulse](https://packagist.org/packages/jonaspardon/wn-pulse-plugin) - Laravel Pulse performance dashboard for Winter CMS, with backend permissions and Winter user attribution.
