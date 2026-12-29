@@ -160,6 +160,7 @@ Winter CMS is also compatible with most OctoberCMS plugins available at https://
 - [MarcoMessa.Vite](https://packagist.org/packages/marcomessa/wn-vite-plugin) - Plugin required for Vite TailwindCss Theme.
 - [Mercator.LocalFonts](https://packagist.org/packages/mercator/wn-localfonts-plugin) - Localize Google, Bunny, and Fontshare fonts for Winter CMS
 - [Mercator.Media](https://packagist.org/packages/mercator/wn-media-plugin) - Various enhancements for image resizing and processing using Intervention Image.
+- [Mercator.Messaging](https://packagist.org/packages/mercator/wn-messaging-plugin) - Send Telegram, ntfy and Web Push messages from Twig, PHP or the backend.
 - [Mercator.Passwordless](https://packagist.org/packages/mercator/wn-passwordless-plugin) - Passwordless frontend login for Winter.User users.
 - [Mercator.SecretPage](https://packagist.org/packages/mercator/wn-secretpage-plugin) - Password-protection of individual CMS or Winter Static Pages.
 - [Mercator.Totp2fa](https://github.com/helmutkaufmann/wn-totp2fa-plugin) - Time-based one time password two-factor authentication (TOTP 2FA) for Winter CMS backend users.
